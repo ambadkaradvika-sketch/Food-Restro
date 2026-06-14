@@ -6,8 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://food-folio.onrender.com">🌐 Live Demo</a> •
-  <a href="https://github.com/mahalakshmi-005/Food-Folio">📂 Repository</a>
+  <a href="https://food-folio.onrender.com">🌐 Live Demo</a>
 </p>
 
 ---
@@ -106,14 +105,6 @@ npm run build
 * ⚡ Performance Optimization
 * 🔐 Authentication
 * 💳 Payment Integration
-
----
-
-## 👩‍💻 Author
-
-**Mahalakshmi Kannan**
-
-🔗 https://www.linkedin.com/in/maha-lakshmi-k-96682a36b/
 
 ---
 
